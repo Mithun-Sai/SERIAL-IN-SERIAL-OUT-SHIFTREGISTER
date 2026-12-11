@@ -39,7 +39,7 @@ Developed by: Mithun Sai P
 
 RegisterNumber: 212225100026
 
-```
+```verilog
 module siso (
     input clk,
     input serial_in,
